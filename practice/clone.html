@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Page</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; margin: 0 auto; }
+    img { display: block; width: 100%; background: #ddd; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    p { color: #555; line-height: 1.6; margin-bottom: 0.5rem; }
+    button { width: 200px; justify-self: center; padding: 0.5rem 1.5rem; border: none; border-radius: 5px; background: #333; color: #fff; cursor: pointer; }
+    input[type="text"] { padding: 0.4rem 0.75rem; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; width: 100%; }
+    label { display: flex; align-items: center; gap: 0.5rem; }
+    /* Layout */
+    .c1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+    }
+    .c2 {
+      padding: 1rem;
+    }
+    .c3 {
+      padding: 1rem;
+    }
+    .c4 {
+      aspect-ratio: 8 / 3;
+    }
+    .c5 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .linkset {
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+    .c6 {
+      display: grid;
+      grid:
+        'top top top top' 150px
+        'vid vid vid ar1' 1fr
+        'vid vid vid ar2' 1fr
+        'ar3 ar4 ar5 ar6' 1fr
+        / 1fr 1fr 1fr 1fr;
+      padding: 1rem;
+    }
+    .c7 {
+      grid-area: top;
+      padding: 1rem;
+    }
+    .c8 {
+      text-align: center;
+    }
+    .c9 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .c10 {
+      grid-area: vid;
+      padding: 1rem;
+    }
+    .c11 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c12 {
+      grid-area: ar2;
+      padding: 1rem;
+    }
+    .c13 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c14 {
+      grid-area: ar1;
+      padding: 1rem;
+    }
+    .c15 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c16 {
+      grid-area: ar3;
+      padding: 1rem;
+    }
+    .c17 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c18 {
+      grid-area: ar4;
+      padding: 1rem;
+    }
+    .c19 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c20 {
+      grid-area: ar5;
+      padding: 1rem;
+    }
+    .c21 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c22 {
+      grid-area: ar6;
+      padding: 1rem;
+    }
+    .c23 {
+      padding: 1rem;
+    }
+    .c24 {
+      padding: 1rem;
+    }
+    .c25 {
+      text-align: center;
+    }
+    .c26 {
+      text-align: center;
+    }
+    .c27 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .c28 {
+      padding: 1rem;
+    }
+    .c29 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c30 {
+      padding: 1rem;
+    }
+    .c31 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c32 {
+      padding: 1rem;
+    }
+    .c33 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c34 {
+      display: grid;
+      grid:
+        'top  top  top  top' 100px
+        'c1   c2   c3   c4' 1fr
+        'show show show show' 50px
+        / 1fr 1fr 1fr 1fr;
+      padding: 1rem;
+    }
+    .c35 {
+      grid-area: top;
+      padding: 1rem;
+    }
+    .c36 {
+      text-align: center;
+    }
+    .c37 {
+      text-align: center;
+    }
+    .c38 {
+      grid-area: c1;
+      padding: 1rem;
+    }
+    .c39 {
+      width: 65%;
+      aspect-ratio: 1;
+    }
+    .c40 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c41 {
+      width: 65%;
+      aspect-ratio: 8 / 3;
+    }
+    .c42 {
+      grid-area: c2;
+      padding: 1rem;
+    }
+    .c43 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c44 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c45 {
+      width: 65%;
+      aspect-ratio: 8 / 3;
+    }
+    .c46 {
+      grid-area: c3;
+      padding: 1rem;
+    }
+    .c47 {
+      width: 65%;
+      aspect-ratio: 8 / 3;
+    }
+    .c48 {
+      width: 65%;
+      aspect-ratio: 3 / 4;
+    }
+    .c49 {
+      width: 65%;
+      aspect-ratio: 3 / 4;
+    }
+    .c50 {
+      grid-area: c4;
+      padding: 1rem;
+    }
+    .c51 {
+      width: 65%;
+      aspect-ratio: 8 / 3;
+    }
+    .c52 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c53 {
+      width: 65%;
+      aspect-ratio: 8 / 3;
+    }
+    .c54 {
+      grid-area: show;
+    }
+    .c55 {
+      padding: 0.5rem;
+    }
+    .c56 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .c57 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c58 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c59 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c60 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c61 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c62 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c63 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c64 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c65 {
+      height: 2.5rem;
+      width: 3.33rem;
+    }
+    .c66 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+    }
+    .c67 {
+      height: 2.5rem;
+      width: 6.67rem;
+    }
+    .c34 img{
+        margin: 40px;
+    }
+  </style>
+</head>
+<body>
+    <p>Layout cloned from <a target="_blank" href="https://www.loc.gov/">
+        Library of Congress</a></p>
+<header class="c1">
+  <h1>Page Heading</h1>
+  <input type="text" placeholder="Enter text">
+</header>
+<main class="c2">
+  <div class="c3">
+    <img src="placeholder.jpg" alt="" class="c4">
+    <div class="c5">
+        <p class="linkset">link</p>
+      <p class="linkset">link</p>
+      <p class="linkset">link</p>
+      <p class="linkset">link</p>
+      <p class="linkset">link</p>
+    </div>
+  </div>
+  <div class="c6">
+    <div class="c7">
+      <h2 class="c8">Section Heading</h2>
+      <div class="c9" >
+        <p class="linkset">link</p>
+        <p class="linkset">link</p>
+        <p class="linkset">link</p>
+        <p class="linkset">link</p>
+        <p class="linkset">link</p>
+      </div>
+    </div>
+    <div class="c10">
+      <img src="placeholder.jpg" alt="" class="c11">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c12">
+      <img src="placeholder.jpg" alt="" class="c13">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c14">
+      <img src="placeholder.jpg" alt="" class="c15">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c16">
+      <img src="placeholder.jpg" alt="" class="c17">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c18">
+      <img src="placeholder.jpg" alt="" class="c19">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c20">
+      <img src="placeholder.jpg" alt="" class="c21">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c22">
+      <img src="placeholder.jpg" alt="" class="c21">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+  </div>
+  <div class="c23">
+    <div class="c24">
+      <h2 class="c25">Section Heading</h2>
+      <p class="c26">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c27">
+      <div class="c28">
+        <img src="placeholder.jpg" alt="" class="c29">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+      </div>
+      <div class="c30">
+        <img src="placeholder.jpg" alt="" class="c31">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+      </div>
+      <div class="c32">
+        <img src="placeholder.jpg" alt="" class="c33">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+      </div>
+    </div>
+  </div>
+  <div class="c34">
+    <div class="c35">
+      <h2 class="c36">Section Heading</h2>
+      <p class="c37">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    </div>
+    <div class="c38">
+      <img src="placeholder.jpg" alt="" class="c39">
+      <img src="placeholder.jpg" alt="" class="c40">
+      <img src="placeholder.jpg" alt="" class="c41">
+    </div>
+    <div class="c42">
+      <img src="placeholder.jpg" alt="" class="c43">
+      <img src="placeholder.jpg" alt="" class="c44">
+      <img src="placeholder.jpg" alt="" class="c45">
+    </div>
+    <div class="c46">
+      <img src="placeholder.jpg" alt="" class="c47">
+      <img src="placeholder.jpg" alt="" class="c48">
+      <img src="placeholder.jpg" alt="" class="c49">
+    </div>
+    <div class="c50">
+      <img src="placeholder.jpg" alt="" class="c51">
+      <img src="placeholder.jpg" alt="" class="c52">
+      <img src="placeholder.jpg" alt="" class="c53">
+    </div>
+    <button class="c54">Click me</button>
+  </div>
+</main>
+<footer class="c55">
+  <div class="c56">
+    <p>link</p>
+    <img src="placeholder.jpg" alt="" class="c57">
+    <img src="placeholder.jpg" alt="" class="c58">
+    <img src="placeholder.jpg" alt="" class="c59">
+    <img src="placeholder.jpg" alt="" class="c60">
+    <img src="placeholder.jpg" alt="" class="c61">
+    <img src="placeholder.jpg" alt="" class="c62">
+    <img src="placeholder.jpg" alt="" class="c63">
+    <img src="placeholder.jpg" alt="" class="c64">
+    <img src="placeholder.jpg" alt="" class="c65">
+    <p>link</p>
+  </div>
+  <div class="c66">
+      <p>link<br>link<br>link</p>
+    <p>link<br>link<br>link</p>
+    <p>link<br>link<br>link</p>
+    <div style="display: flex;">
+        <img src="placeholder.jpg" alt="" class="c67">
+        <img src="placeholder.jpg" alt="" class="c67">
+    </div>
+  </div>
+</footer>
+  <script>
+  (function() {
+    var s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/gh/gracehoppercenter/validate@1.0.5/validate.js";
+    s.async = false;
+    document.head.appendChild(s);
+  })();
+  </script>
+</body>
+</html>
