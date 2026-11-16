@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hole in One</title>
+  <link rel="icon" type="image/png" 
+  href="https://cdn-icons-png.flaticon.com/512/1041/1041345.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background-color: #9c6e4f;font-family: system-ui, sans-serif; 
+        margin: 0 auto; }
+    header {background-color: #81604a; border-bottom: 3px solid black;
+    position: sticky; top: 0; /*looked this up */} 
+    img { display: block; width: 100%; background: #ddd; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    p { font-size: 1rem; font-weight: 600; color: pink; 
+        line-height: 1.6; margin-bottom: 0.5rem; }
+    /* rem is used for h1,h2,h3, and p to make sure there's a hierarchy
+     of size*/
+    .cta { font-size: 1.7rem; font-weight: bold; padding: 1.5rem 1.5rem; 
+        border: none; border-radius: 5px; background: #333; color: #fff; 
+        cursor: pointer; }
+    /* cta's padding is in rem units to make sure they are visible 
+       wherever */
+    nav { display: flex; gap: 1rem; }
+    nav a { text-decoration: none; color: inherit; }
+    hr { border: none; height: 2px; background-color: #333; 
+        margin: 20px 0; border-top: 4px double black; }
+footer { background-color: #81604a; border-top: 3px solid black; }
+    /* Layout */
+
+    .c1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+    }
+    .c2 {
+      height: 2.5rem;
+      width: 2.5rem;
+    }
+    .c3 {
+      padding: 1rem;
+    }
+    .c4 {
+      text-align: center;
+      align-self: center;
+      font-size: 10vw;
+     /* The restaurant name should take up a big part of the screen,
+      no matter where it's viewed*/
+    }
+
+    .c5 {
+      aspect-ratio: 8 / 3;
+    }
+    .c6 {
+      padding: 2rem;
+    }
+    .c7 {
+      text-align: center;
+    }
+    .c8 {
+      text-align: center;
+    }
+    .c9 {
+      padding: 1rem;
+    }
+    .c10 {
+      padding: 2rem;
+      padding-top: 0px;
+    }
+    .c11 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .c12 {
+      padding: 1rem;
+    }
+    .c13 {
+      aspect-ratio: 4 / 3;
+    }
+    .c14 {
+      padding: 1rem;
+    }
+    .c15 {
+      aspect-ratio: 4 / 3;
+    }
+    .c16 {
+      padding: 1rem;
+    }
+    .c17 {
+      aspect-ratio: 4 / 3;
+    }
+    .c18 {
+      padding: 2rem;
+    }
+    .c19 {
+      text-align: right;
+      transform: rotate(180deg);
+    }
+    .c20 {
+      padding: 1rem;
+    }
+    .c21 {
+        display: flex;
+        align-items: center;
+        justify-content: center
+    }
+    .cnh3{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+  </style>
+</head>
+<body>
+<header class="c1">
+  
+  <img src="placeholder.jpg" alt="" class="c2">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Order</a>
+    <a href="#">Menu</a>
+    <a href="#">EZPutt</a>
+  </nav>
+</header>
+<main style="padding-top: 0px;" class="c3">
+    <div class="c10">
+  <h1 class="c4">Hole In &#127849;ne</h1>
+  <img src="placeholder.jpg" alt="hero image" class="c5">
+  <section class="c6">
+    <h2 class="c7">World's most delicious donuts</h2>
+        <p>Come down to Hole in One, gladly <em>putt</em> inside EZPutt's
+        golf fields.</p>
+      <button class="cta">Order or reserve now</button>
+  </section>
+    </div>
+  <hr>
+  <h2>Some of our specials</h2>
+  <section class="c11">
+    <div class="c12">
+        <div class="cnh3"><h3 style="">Chocolate Deluxe</h3></div>
+      <img src="placeholder.jpg" alt="" class="c13">
+    </div>
+    <div class="c14">
+        <div class="cnh3"><h3>Boston Cream</h3></div>
+      <img src="placeholder.jpg" alt="" class="c15">
+    </div>
+    <div class="c16">
+        <div class="cnh3"><h3>Graham Quacker &#129414;</h3></div>
+      <img src="placeholder.jpg" alt="" class="c17">
+    </div>
+  </section>
+<div class="c21">
+    <button class="cta">See More</button>
+</div>
+<hr>
+  <section class="c18">
+    <h2 class="c19">Donuts so good they will make you flip!</h2>
+    <p>Come down to EZPutt's cafeteria and enjoy some donuts!</p>
+    <button class="cta">Copy Address</button>
+  </section>
+</main>
+<footer class="c20">
+    <p>&copy;Hole In One 2026</p>
+    <p><a href="mailto:example@email.com">example@email.com</a></p>
+</footer>
+  <script>
+  (function() {
+    var s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/gh/gracehoppercenter/validate@1.0.5/validate.js";
+    s.async = false;
+    document.head.appendChild(s);
+  })();
+  </script>
+</body>
+</html>
+
+
