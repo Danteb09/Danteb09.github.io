@@ -1,48 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<title>Hello 3W</title>
-		<script src="validate.js"></script>
-                <link rel="icon" href="favicon.ico" 
-                                 type="image/x-icon">
-		<style>
-                q{
-                        font-family:chalkduster, fantasy;
-                }
-		body{
-			background-color:skyblue;
-		}
-		p{
-			font-family:sans-serif;
-		}
-		h1{
-			font-family:Copperplate,Fantasy;
-		}
-		</style>
+    <head>
+        <title>Hello 3W</title>
+        <script src="validate.js"></script>
+        <link rel="icon" href="favicon.ico" 
+                         type="image/x-icon">
+        <style>
+            q{
+                font-family: 'chalkduster', fantasy;
+            }
+            body{
+                background-color: skyblue;
+                font-family: 'Atkinson Hyperlegible', 'Trebuchet MS', 
+                sans-serif;
+                /* I used web-safe font link (the first link), as well as
+                   taking atkinson hyperlegible from the lecture page*/
+            }
+            h1{
+                text-transform: capitalize;
+            }
+            .nomar *{
+                margin-top: 0px;
+                margin-bottom: 0px;
+            }
+            .qte{
+                width: 20vw;
+                text-align: center;
+            }
+            .smimg{
+                width: 30%;
+            }
+        </style>
 	</head>
 	<body>
             <header>
     <h1>Welcome to my website</h1>	
             </header>
             <main>
-<p>I plan to use this website as sort of a portfolio, for my web design class. 
-</p>
-<p> The URL of the website that inspired me is "
-<a href="https://mamky.github.io/index.html" target="_blank">
-https://mamky.github.io/index.html</a>"
-<br> I found it to be really aesthetically pleasing, and I like the 
-way that it organizes its content. For example, it separates projects and 
-classwork into the left and right column in the 'Projects' page.</p>
-<img src="images/summerglow-fractal-original.jpg"
-srcset="images/summerglow-fractal-small.jpg 480w,
-        images/summerglow-fractal-medium.jpg 800w,
-        images/summerglow-fractal-large.jpg, 1200w" 
-        alt="A red and blue spiral fractal">
-<p>Image source: Charles Thonney, from Pixabay</p>
+                <p>I plan to use this website as sort of a portfolio, for 
+                my web design class. </p>
+                <p> The URL of the website that inspired me is 
+                "<a href="https://mamky.github.io/index.html" 
+                    target="_blank">https://mamky.github.io/index.html</a>"
+                <br>I found it to be really aesthetically pleasing, and I 
+                like the way that it organizes its content. For example, 
+                it separates projects and classwork into the left and right 
+                column in the 'Projects' page.</p>                    
+                <div class="nomar">
+                <img class="smimg"
+                     src="images/summerglow-fractal-original.jpg"
+                     srcset="images/summerglow-fractal-small.jpg 480w,
+                            images/summerglow-fractal-medium.jpg 800w,
+                            images/summerglow-fractal-large.jpg, 1300w" 
+                            alt="A red and blue spiral fractal">
+                <p>Image source: Charles Thonney, from Pixabay</p>
+                </div>
             </main>
 <footer>
-    <p><q>I know that I know nothing.</q>
-            <br>-Socrates</p> 
+    <div class="nomar qte">
+        <p><br><q>I know that I know nothing.</q></p>
+        <p>-Socrates</p> 
+    </div>
 </footer>
 	</body>
 </html>
