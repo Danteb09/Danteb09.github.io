@@ -18,8 +18,8 @@
     h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
     p { font-size: 1rem; font-weight: 600; color: pink; 
         line-height: 1.6; margin-bottom: 0.5rem; }
-    /* rem is used for h1,h2,h3, and p to make sure there's a hierarchy
-     of size*/
+    /* rem is used for h1,h2,h3, and p to make sure there's a 
+       universal hierarchy of size*/
     .cta { font-size: 1.7rem; font-weight: bold; padding: 1.5rem 1.5rem; 
         border: none; border-radius: 5px; background: #333; color: #fff; 
         cursor: pointer; }
@@ -29,6 +29,7 @@
     nav a { text-decoration: none; color: inherit; }
     hr { border: none; height: 2px; background-color: #333; 
         margin: 20px 0; border-top: 4px double black; }
+    /* px are used for hr to make a thin line */
 footer { background-color: #81604a; border-top: 3px solid black; }
     /* Layout */
 
@@ -116,6 +117,10 @@ footer { background-color: #81604a; border-top: 3px solid black; }
         align-items: center;
         justify-content: center;
     }
+    .donca{
+        font-size: 250%;
+        /* % to make text fit cleanly with cards*/
+    }
   </style>
 </head>
 <body>
@@ -144,15 +149,15 @@ footer { background-color: #81604a; border-top: 3px solid black; }
   <h2>Some of our specials</h2>
   <section class="c11">
     <div class="c12">
-        <div class="cnh3"><h3 style="">Chocolate Deluxe</h3></div>
+        <div class="cnh3"><h3 class="donca">Chocolate Deluxe</h3></div>
       <img src="placeholder.jpg" alt="" class="c13">
     </div>
     <div class="c14">
-        <div class="cnh3"><h3>Boston Cream</h3></div>
+        <div class="cnh3"><h3 class="donca">Boston Cream</h3></div>
       <img src="placeholder.jpg" alt="" class="c15">
     </div>
     <div class="c16">
-        <div class="cnh3"><h3>Graham Quacker &#129414;</h3></div>
+        <div class="cnh3"><h3 class="donca">Graham Quacker &#129414;</h3></div>
       <img src="placeholder.jpg" alt="" class="c17">
     </div>
   </section>
