@@ -6,14 +6,36 @@
   All of your CSS goes in this file.
  */
 body {
-  background-color: maroon;
+  background-color: none;
   max-width:75vw;
   margin: 0 auto;
 }
 
-/* REMEMBER TO CHANGE quick-links BACK TO VISIBLE!!! */
-#skip-link, #quick-links{
+#skip-link,{
     display: none;
+}
+.quick-link-list{
+    display: grid;
+    grid:
+       "ql1 ql2 ql3 ql4 ql5" 4rem
+        "ql6 ql7 ql8 ql9 ql10" 4rem
+      / repeat(5, 4rem);
+    max-width: none;
+}
+.quick-link-list:nth-child(1){grid-area: "ql1";}
+.quick-link-list:nth-child(2){grid-area: "ql2";}
+.quick-link-list:nth-child(3){grid-area: "ql3";}
+.quick-link-list:nth-child(4){grid-area: "ql4";}
+.quick-link-list:nth-child(5){grid-area: "ql5";}
+.quick-link-list:nth-child(6){grid-area: "ql6";}
+.quick-link-list:nth-child(7){grid-area: "ql7";}
+.quick-link-list:nth-child(8){grid-area: "ql8";}
+.quick-link-list:nth-child(9){grid-area: "ql9";}
+.quick-link-list:nth-child(10){grid-area: "ql10";}
+
+.quick-link-list img{
+      width: 100px;
+      height: auto;
 }
 .hero-image{
     width: 75vw;
@@ -25,10 +47,19 @@ p,h1,h2,h3{
     display: none;
 }
 
+.menu-item{
+  padding-right: none;
+}
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
 }
+
+.menu-item:hover .submenu li,
+.menu-item:focus-within .submenu li{
+    padding-right: 8vw;
+}
+
 #disclaimer{
     margin: 0; 
     padding: 20px;
@@ -61,15 +92,14 @@ p,h1,h2,h3{
     background-color: blue;
 }
 
-ul{
+nav ul{
 display: flex;
 }
-ul:nth-child(2){
+.menu:nth-child(2){
     padding-right: 0px
 }
-ul > li{
-/*    margin-left: 4vw;*/
-    padding-right: 8vw;
+nav ul li{
+    padding-right: 16vw;
 }
 
 #branding{
