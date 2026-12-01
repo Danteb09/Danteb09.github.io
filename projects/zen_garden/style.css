@@ -6,12 +6,13 @@
   All of your CSS goes in this file.
  */
 body {
-  background-color: none;
-  max-width:75vw;
+  background-color: lemonchiffon;
+/*  max-width:75vw;*/
   margin: 0 auto;
+  font-size: 1.5vw;
 }
 
-#skip-link,{
+#skip-link{
     display: none;
 }
 .quick-link-list{
@@ -93,22 +94,48 @@ p,h1,h2,h3{
 }
 
 nav ul{
-display: flex;
+    display: flex;
+    justify-content: space-between;    
+    padding-left: 0px
 }
+/*
 .menu:nth-child(2){
     padding-right: 0px
 }
-nav ul li{
-    padding-right: 16vw;
+*/
+nav > ul{
+/*    padding-right: 16vw;*/
+    list-style: none;
+}
+
+nav{
+    margin-right: 2vh;
+}
+
+nav ul > li{
+    margin-left: 2vw;
+    padding-right: 0px;
 }
 
 #branding{
-    display: flex;
-    justify-content: center;
+    display: none;
 }
 #branding img{
     background: rgb(38,38,38);
     padding: 10px;
     width: 25vw;
     aspect-ratio: 2 / 1;
+}
+
+#utility-nav ul::before {
+    content: "";
+    padding: 1.5vh;    
+    padding-top: 7vh;
+    padding-right: 16vw;
+    margin-left: .5vw;
+    display: block;
+    background-image: url("images/at-logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 }
