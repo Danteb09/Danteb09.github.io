@@ -5,34 +5,36 @@
 
   All of your CSS goes in this file.
  */
+/* #ADD46D is AT green (mosswood)  
+ * #131D3C is AT navy blue */
 body {
-  background-color: lemonchiffon;
+  background-color: #131D3C;
 /*  max-width:75vw;*/
   margin: 0 auto;
   font-size: 1.5vw;
 }
+a {
+  color: #0066cc;             
+  text-decoration: none;      
+  font-weight: bold;          
+  font-family: sans-serif;    
+}
+
 
 #skip-link{
     display: none;
 }
 .quick-link-list{
     display: grid;
-    grid:
-       "ql1 ql2 ql3 ql4 ql5" 4rem
-        "ql6 ql7 ql8 ql9 ql10" 4rem
-      / repeat(5, 4rem);
     max-width: none;
+    grid:
+      "ql1 ql2 ql3 ql4 ql5" 1fr
+      "ql6 ql7 ql8 ql9 ql10" 1fr
+      "ql11 ql11 ql11 ql11 ql11" 1fr
+      /1fr 1fr 1fr 1fr 1fr;
+    
+    gap: 1fr;
 }
-.quick-link-list:nth-child(1){grid-area: "ql1";}
-.quick-link-list:nth-child(2){grid-area: "ql2";}
-.quick-link-list:nth-child(3){grid-area: "ql3";}
-.quick-link-list:nth-child(4){grid-area: "ql4";}
-.quick-link-list:nth-child(5){grid-area: "ql5";}
-.quick-link-list:nth-child(6){grid-area: "ql6";}
-.quick-link-list:nth-child(7){grid-area: "ql7";}
-.quick-link-list:nth-child(8){grid-area: "ql8";}
-.quick-link-list:nth-child(9){grid-area: "ql9";}
-.quick-link-list:nth-child(10){grid-area: "ql10";}
 
 .quick-link-list img{
       width: 100px;
@@ -96,26 +98,23 @@ p,h1,h2,h3{
 nav ul{
     display: flex;
     justify-content: space-between;    
-    padding-left: 0px
 }
-/*
-.menu:nth-child(2){
-    padding-right: 0px
+
+#utility-nav ul{
+    display: flex;
+    justify-content: space-evenly;
 }
-*/
+
 nav > ul{
 /*    padding-right: 16vw;*/
     list-style: none;
+    padding: 5vh;
 }
 
 nav{
     margin-right: 2vh;
 }
 
-nav ul > li{
-    margin-left: 2vw;
-    padding-right: 0px;
-}
 
 #branding{
     display: none;
@@ -127,15 +126,20 @@ nav ul > li{
     aspect-ratio: 2 / 1;
 }
 
-#utility-nav ul::before {
+#utility-nav::before {
     content: "";
-    padding: 1.5vh;    
-    padding-top: 7vh;
-    padding-right: 16vw;
-    margin-left: .5vw;
-    display: block;
+    padding: 5vh 10vw;    
+    display: flex;
     background-image: url("images/at-logo.png");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
+    margin-left: 1rem;
 }
+#utility-nav{
+    background-color: ivory;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+  }
+
