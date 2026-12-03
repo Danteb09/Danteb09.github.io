@@ -13,6 +13,8 @@ body {
   margin: 0 auto;
   font-size: 1.5vw;
 }
+p,h1,h2,h3{
+}
 a {
   color: #0066cc;             
   text-decoration: none;      
@@ -40,12 +42,35 @@ a {
       width: 100px;
       height: auto;
 }
+#hero{
+    width: 100%;
+    display: flex;
+    position: relative;
+    justify-content:center;
+}
+
 .hero-image{
-    width: 75vw;
+    position: relative;
+    display: block;
+    z-index: 1;
 }
-p,h1,h2,h3{
-    color: ivory;
+
+.hero-text{
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: ivory;
+    top: 50%;
+    color: #131D3C;
+    padding: 2vw;
+    font-family: 'Segoe Print', 'Bradley Hand', Chilanka, TSCu_Comic, casual, cursive;
+
 }
+
+
 .submenu {
     display: none;
 }
