@@ -5,30 +5,134 @@
 
   All of your CSS goes in this file.
  */
+/* #ADD46D is AT green (mosswood)  
+ * #131D3C is AT navy blue */
 body {
-  background-color: maroon;
-  max-width:75vw;
+  background-color: #131D3C;
+/*  max-width:75vw;*/
   margin: 0 auto;
-}
-
-/* REMEMBER TO CHANGE quick-links BACK TO VISIBLE!!! */
-#skip-link, #quick-links{
-    display: none;
-}
-.hero-image{
-    width: 75vw;
+  font-size: 1.5vw;
 }
 p,h1,h2,h3{
-    color: ivory;
 }
+a {
+  color: #0066cc;             
+  text-decoration: none;      
+  font-weight: ;          
+  font-family: sans-serif;    
+}
+a:hover{
+    color:#3e83c7;
+    text-decoration: underline;
+}
+ul,ol{
+    list-style-type: none;
+}
+
+
+#skip-link{
+    display: none;
+}
+.quick-link-list{
+    display: grid;
+    max-width: none;
+    grid:
+      "ql1 ql2 ql3 ql4 ql5" 1fr
+      "ql6 ql7 ql8 ql9 ql10" 1fr
+      "ql11 ql11 ql11 ql11 ql11" 1fr
+      /1fr 1fr 1fr 1fr 1fr;
+    
+    gap: 1fr;
+}
+
+.quick-link-list img{
+      width: 100px;
+      height: auto;
+}
+#hero{
+    width: 100vw;
+    display: flex;
+    position: relative;
+    justify-content:center;
+}
+
+.hero-image{
+    position: relative;
+    display: block;
+    z-index: 1;
+    width: 90vw;
+    height: 70vh;
+    object-fit: cover;
+}
+
+.hero-text{
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: ivory;
+    top: 50%;
+    color: #131D3C;
+    padding: 2vw;
+    font-family: 'Bradley Hand',  cursive;
+}
+
+.hero-text h1{
+    margin-bottom:0px;
+}
+
+.hero-text p{
+    margin-top: 3vh;
+}
+
+.hero-text a{
+    background-color: #ADD46D;
+    padding: 20px
+}
+
+.hero-text a:hover,
+.hero-text a:focus-within{
+    background-color: #9cbf62;
+}
+
+.menu-item{
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+.menu-item {
+    background-color:#ADD46D;
+    border-radius: 5vw;
+    padding: 0.5vw;
+    position: relative;
+}
+
 .submenu {
     display: none;
+    position: absolute;
+    z-index: 2;
+    background-color: #9cbf62;
+    top: 100%;
+    left: 0%;
+    width: max-content;
 }
 
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
+    background-color:#9cbf62;
+    border-radius: 0px 2vw 2vw 2vw;
+    padding: 0.5vw;
 }
+
+.menu-item:hover,
+.menu-item:focus-within{
+    background-color: #9cbf62;
+    border-radius: 5vw 5vw 5vw 0px;
+}
+#disclaimer{display:none;}
 #disclaimer{
     margin: 0; 
     padding: 20px;
@@ -61,24 +165,60 @@ p,h1,h2,h3{
     background-color: blue;
 }
 
-ul{
-display: flex;
+.main-nav{
+    position: relative;
 }
-ul:nth-child(2){
-    padding-right: 0px
-}
-ul > li{
-/*    margin-left: 4vw;*/
-    padding-right: 8vw;
+.menu{
+    padding: 0px;
+    padding-left: 1rem
 }
 
-#branding{
+.submenu li{
+    padding: .4rem 0px 0px .4rem;
+}
+
+nav ul{
     display: flex;
-    justify-content: center;
+    justify-content: space-between;    
+    align-items: start;
 }
-#branding img{
-    background: rgb(38,38,38);
-    padding: 10px;
-    width: 25vw;
-    aspect-ratio: 2 / 1;
+
+#utility-nav ul{
+    display: flex;
+    justify-content: space-between;
+    width: 75%;
 }
+
+nav > ul{
+/*    padding-right: 16vw;*/
+    list-style: none;
+    padding: 5vh;
+}
+
+nav{
+    margin-right: 2vh;
+}
+
+
+#branding{
+    display: none;
+}
+
+#utility-nav::before {
+    content: "";
+    padding: 5vh 10vw;    
+    display: flex;
+    background-image: url("images/at-logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-left: 1rem;
+}
+#utility-nav{
+    background-color: ivory;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    width:100%;
+  }
+
