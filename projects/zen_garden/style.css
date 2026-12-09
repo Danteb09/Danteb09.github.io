@@ -18,7 +18,6 @@ p,h1,h2,h3{
 a {
   color: #0066cc;             
   text-decoration: none;      
-<<<<<<< HEAD
   font-weight: ;          
   font-family: sans-serif;    
 }
@@ -29,11 +28,6 @@ a:hover{
 ul,ol{
     list-style-type: none;
 }
-=======
-  font-weight: bold;          
-  font-family: sans-serif;    
-}
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
 
 
 #skip-link{
@@ -56,11 +50,7 @@ ul,ol{
       height: auto;
 }
 #hero{
-<<<<<<< HEAD
     width: 100vw;
-=======
-    width: 100%;
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
     display: flex;
     position: relative;
     justify-content:center;
@@ -70,12 +60,9 @@ ul,ol{
     position: relative;
     display: block;
     z-index: 1;
-<<<<<<< HEAD
     width: 90vw;
     height: 70vh;
     object-fit: cover;
-=======
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
 }
 
 .hero-text{
@@ -89,7 +76,6 @@ ul,ol{
     top: 50%;
     color: #131D3C;
     padding: 2vw;
-<<<<<<< HEAD
     font-family: 'Bradley Hand',  cursive;
 }
 
@@ -122,12 +108,6 @@ ul,ol{
     padding: 0.5vw;
     position: relative;
 }
-=======
-    font-family: 'Segoe Print', 'Bradley Hand', Chilanka, TSCu_Comic, casual, cursive;
-
-}
-
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
 
 .submenu {
     display: none;
@@ -139,9 +119,6 @@ ul,ol{
     width: max-content;
 }
 
-.menu-item{
-  padding-right: none;
-}
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
     display: block;
@@ -150,20 +127,12 @@ ul,ol{
     padding: 0.5vw;
 }
 
-<<<<<<< HEAD
 .menu-item:hover,
 .menu-item:focus-within{
     background-color: #9cbf62;
     border-radius: 5vw 5vw 5vw 0px;
 }
 #disclaimer{display:none;}
-=======
-.menu-item:hover .submenu li,
-.menu-item:focus-within .submenu li{
-    padding-right: 8vw;
-}
-
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
 #disclaimer{
     margin: 0; 
     padding: 20px;
@@ -196,7 +165,6 @@ ul,ol{
     background-color: blue;
 }
 
-<<<<<<< HEAD
 .main-nav{
     position: relative;
 }
@@ -213,31 +181,6 @@ nav ul{
     display: flex;
     justify-content: space-between;    
     align-items: start;
-=======
-nav ul{
-    display: flex;
-    justify-content: space-between;    
-}
-
-#utility-nav ul{
-    display: flex;
-    justify-content: space-evenly;
-}
-
-nav > ul{
-/*    padding-right: 16vw;*/
-    list-style: none;
-    padding: 5vh;
-}
-
-nav{
-    margin-right: 2vh;
-}
-
-
-#branding{
-    display: none;
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
 }
 
 #utility-nav ul{
@@ -246,7 +189,6 @@ nav{
     width: 75%;
 }
 
-<<<<<<< HEAD
 nav > ul{
 /*    padding-right: 16vw;*/
     list-style: none;
@@ -262,8 +204,6 @@ nav{
     display: none;
 }
 
-=======
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
 #utility-nav::before {
     content: "";
     padding: 5vh 10vw;    
@@ -279,9 +219,6 @@ nav{
     align-items: center;
     justify-content: space-between;
     display: flex;
-<<<<<<< HEAD
     width:100%;
-=======
->>>>>>> def858c9c55e4198db991f22e21b08cf2987165e
   }
 
