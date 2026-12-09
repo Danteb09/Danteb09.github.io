@@ -7,6 +7,7 @@
  */
 /* #ADD46D is AT green (mosswood)  
  * #131D3C is AT navy blue */
+@import url(https://fonts.bunny.net/css?family=actor:400|arizonia:400);
 body {
   background-color: #131D3C;
 /*  max-width:75vw;*/
@@ -15,14 +16,17 @@ body {
 }
 h2{
     color: #ADD46D;
-    font-family: sans-serif;
+    font-family: 'Actor', sans-serif;
     align-self: start;
 }    
+p {
+    font-family: 'Actor', sans-serif;
+}
 a {
   color: #0066cc;             
   text-decoration: none;      
-  font-weight: ;          
-  font-family: sans-serif;    
+  font-weight: 600;          
+  font-family: 'Actor', sans-serif;
 }
 a:hover, .button:hover,.more-link:hover,
 .button:focus-within,.more-link:focus-within{
@@ -73,7 +77,6 @@ ul,ol{
 .quick-link-list li:nth-child(10){
     grid-row-start: 3;
 }
-
 
 .quick-link-list li:nth-child(2){
     grid-column-start: 3;
@@ -144,7 +147,7 @@ ul,ol{
     top: 50%;
     color: #131D3C;
     padding: 2vw;
-    font-family: 'Bradley Hand',  cursive;
+    font-family: 'Arizonia',  cursive;
 }
 
 .hero-text h1{
@@ -201,20 +204,20 @@ ul,ol{
     background-color: #9cbf62;
     border-radius: 5vw 5vw 5vw 0px;
 }
-#disclaimer{display:none;}
 #disclaimer{
     margin: 0; 
     padding: 20px;
     font-size: 2rem;
     background-color: #A9A9A9D4;
-    border: 2px red dotted;
+    border: 5px red dotted;
     position: absolute; 
-    height: 80vh;
+    height: 99vh;
     z-index: 10;
-    width: 80vw;
+    width: 99vw;
     align-content: center;
     justify-content: center;
-
+    position:fixed;
+top: 0;
     animation: fadeOut 0.4s ease 7s forwards;
 }
 @keyframes fadeOut {
@@ -329,7 +332,14 @@ nav{
     grid-template-columns: 1fr 1fr 1fr;
 
 }
+@media (max-width:600px){
+    .card-list{display:block; width: 70vw;}
 
+    .card img {width:60vw;}
+    .card h3 {font-size:1rem;}
+    .card p{font-size:5vw;}
+    h2{font-size: 10vw; padding: 0.5vw;}
+}
 #events{
     display: flex;
     flex-direction: column;
@@ -342,8 +352,9 @@ nav{
     grid-template-columns: repeat(3, 1fr)
 }
 
-.event-list li{
-
+    .event-date{
+    font-family: 'Actor', sans-serif;
+    color:ivory;
 }
 
 #social img {
