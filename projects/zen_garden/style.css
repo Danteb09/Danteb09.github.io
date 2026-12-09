@@ -1,7 +1,7 @@
 /*
   ITD110 Zen Garden Project
   Your name: Dante
-  Your design concept (one sentence): Restaurant
+  Your design concept (one sentence): AT logo color scheme (we chose it for a reason!)
 
   All of your CSS goes in this file.
  */
@@ -13,20 +13,25 @@ body {
   margin: 0 auto;
   font-size: 1.5vw;
 }
-p,h1,h2,h3{
-}
+h2{
+    color: #ADD46D;
+    font-family: sans-serif;
+    align-self: start;
+}    
 a {
   color: #0066cc;             
   text-decoration: none;      
   font-weight: ;          
   font-family: sans-serif;    
 }
-a:hover{
+a:hover, .button:hover,.more-link:hover,
+.button:focus-within,.more-link:focus-within{
     color:#3e83c7;
     text-decoration: underline;
 }
 ul,ol{
     list-style-type: none;
+    padding: 0px;
 }
 
 
@@ -36,13 +41,66 @@ ul,ol{
 .quick-link-list{
     display: grid;
     max-width: none;
-    grid:
-      "ql1 ql2 ql3 ql4 ql5" 1fr
-      "ql6 ql7 ql8 ql9 ql10" 1fr
-      "ql11 ql11 ql11 ql11 ql11" 1fr
-      /1fr 1fr 1fr 1fr 1fr;
-    
-    gap: 1fr;
+    grid:repeat(3,1fr)/repeat(7, 1fr);
+    width:100vw;
+    background-color:#131D3C;
+}
+
+.quick-link-list li{
+    background-color:#ADD46D;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.quick-link-list li a{
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quick-link-list li:nth-child(5),
+.quick-link-list li:nth-child(6),
+.quick-link-list li:nth-child(7){
+    grid-row-start: 2;
+}
+
+.quick-link-list li:nth-child(8),
+.quick-link-list li:nth-child(9),
+.quick-link-list li:nth-child(11),
+.quick-link-list li:nth-child(10){
+    grid-row-start: 3;
+}
+
+
+.quick-link-list li:nth-child(2){
+    grid-column-start: 3;
+}
+.quick-link-list li:nth-child(3){
+    grid-column-start: 5;
+}
+.quick-link-list li:nth-child(4){
+    grid-column-start: 7;
+}
+.quick-link-list li:nth-child(5){
+    grid-column-start: 2;
+}
+.quick-link-list li:nth-child(6){
+    grid-column-start: 4;
+}
+.quick-link-list li:nth-child(7){
+    grid-column-start: 6;
+}
+.quick-link-list li:nth-child(9){
+    grid-column-start: 3;
+}
+.quick-link-list li:nth-child(10){
+    grid-column-start: 5;
+}
+.quick-link-list li:nth-child(11){
+    grid-column-start: 7;
 }
 
 .quick-link-list img{
@@ -56,6 +114,15 @@ ul,ol{
     justify-content:center;
 }
 
+#news::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: ivory;
+  margin: 1.5rem 0;
+}
+
 .hero-image{
     position: relative;
     display: block;
@@ -66,6 +133,7 @@ ul,ol{
 }
 
 .hero-text{
+    height: 35%;
     position: absolute;
     z-index: 1;
     display: flex;
@@ -87,13 +155,14 @@ ul,ol{
     margin-top: 3vh;
 }
 
-.hero-text a{
+.button,.more-link{
     background-color: #ADD46D;
-    padding: 20px
+    padding: 2vw;
+    border-radius: 2vw;
 }
 
-.hero-text a:hover,
-.hero-text a:focus-within{
+.button:hover,.more-link:hover,
+.button:focus-within,.more-link:focus-within{
     background-color: #9cbf62;
 }
 
@@ -105,7 +174,7 @@ ul,ol{
 .menu-item {
     background-color:#ADD46D;
     border-radius: 5vw;
-    padding: 0.5vw;
+    padding: 2vw;
     position: relative;
 }
 
@@ -114,7 +183,7 @@ ul,ol{
     position: absolute;
     z-index: 2;
     background-color: #9cbf62;
-    top: 100%;
+    top: 80%;
     left: 0%;
     width: max-content;
 }
@@ -222,3 +291,100 @@ nav{
     width:100%;
   }
 
+#news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card img{
+    width: 28vw;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 2px solid #131D3C;
+}
+.card{
+    background-color: ivory;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1vw 1vw 0px 1vw;
+}
+
+.card h3{
+    text-align: center;
+    margin-bottom: 0px;
+}
+.date{
+    margin:0px;
+}
+.card p:nth-of-type(2){
+    text-align: justify;
+}
+.card-list{
+    display: grid;
+    gap: 2vh;
+    width:95%;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+
+#events{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.event-list{
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr)
+}
+
+.event-list li{
+
+}
+
+#social img {
+    width: 2vw;
+    aspect-ratio:1;
+    background-color:#131D3C;
+    padding:.25vw;
+    border-radius:.5vw
+}
+
+footer{
+    background-color: ivory;
+    display:grid;
+    grid:
+        "mvl ads" 2fr
+        "bor bor" 1fr
+        "ins ins" 0px
+        "cop cop" 2fr
+        /1fr 1fr;
+}
+
+footer h2{
+    padding: 2vw 0px;
+}
+#district-contact{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#district-contact address{
+    margin-right: 5vw;
+}
+#legal{
+
+    grid-area: cop;
+}
+#footer-nav{
+    grid-column: span 2;
+}
+#social{
+    grid-area: ins;
+    display: none;
+/* a whole element just for a glorified emoji, getting rid of it */
+}
